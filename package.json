@@ -1,32 +1,38 @@
 {
   "name": "project2txt",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "Concatenate any project (local or GitHub repo) into a single text file for AI",
   "main": "index.js",
   "bin": {
     "project2txt": "./index.js"
   },
   "preferGlobal": true,
-  "keywords": ["cli", "ai", "source", "concat"],
+  "keywords": [
+    "cli",
+    "ai",
+    "source",
+    "concat"
+  ],
   "author": {
-		"name": "da-b1rmuda",
-		"url": "https://github.com/da-b1rmuda"
-	},
-	"license": "MIT",
-	"homepage": "https://github.com/da-b1rmuda/project2txt#readme",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/da-b1rmuda/project2txt.git"
-	},
-	"bugs": {
-		"url": "https://github.com/da-b1rmuda/project2txt/issues"
-	},
-	"engines": {
-		"node": ">=18.0.0"
-	},
+    "name": "da-b1rmuda",
+    "url": "https://github.com/da-b1rmuda"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/da-b1rmuda/project2txt#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/da-b1rmuda/project2txt.git"
+  },
+  "bugs": {
+    "url": "https://github.com/da-b1rmuda/project2txt/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "dependencies": {
     "glob": "^13.0.0",
     "ignore": "^7.0.5",
-    "pino": "^10.1.1" 
+    "pino": "^10.1.1",
+    "tmp": "^0.2.5"
   }
 }

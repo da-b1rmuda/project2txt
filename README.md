@@ -31,10 +31,10 @@ project2txt <path_or_repo> [flags]
 project2txt ./myProject --out bundle.txt --maxLines 5000
 
 # short repo syntax
-project2txt facebook/react --dir scans --name react.txt
+project2txt facebook/react --dir scans --out react.txt
 
 # full URL
-project2txt https://github.com/vercel/next.js --dir output --name next.txt --maxMb 10
+project2txt https://github.com/vercel/next.js --dir output --out next.txt --maxMb 10
 
 # keep clone folder
 project2txt user/repo --keep

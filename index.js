@@ -10,6 +10,7 @@ const ignore = require('ignore');
 const pino   = require('pino');
 const { execSync } = require('child_process');
 const tmp = require('tmp');
+const CWD = process.cwd();
 tmp.setGracefulCleanup();
 
 const logger = pino({ level: 'info' });
@@ -46,7 +47,7 @@ function cloneIfNeeded(input) {
   return clonePath;
 }
 projectRoot = cloneIfNeeded(projectRoot);
-outDir      = path.resolve(projectRoot, outDir);
+outDir = path.resolve(CWD, outDir);
 fs.mkdirSync(outDir, { recursive: true });
 
 const maxBytes = maxSizeMb * 1024 * 1024;
